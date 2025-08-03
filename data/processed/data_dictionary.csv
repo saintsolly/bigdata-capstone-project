@@ -1,0 +1,10 @@
+Variable,Description
+country_code,ISO 3-letter country code
+country_name,Country name
+year,Year of observation
+region,African region classification
+democracy_composite,"Composite democracy score (0-1, higher = more democratic)"
+governance_composite,"Composite governance score (-2.5 to 2.5, higher = better governance)"
+hdi_value,"Human Development Index (0-1, higher = better development)"
+democracy_category,Democracy level category
+development_category,Development level category

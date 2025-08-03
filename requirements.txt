@@ -1,0 +1,48 @@
+# Data Processing and Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+openpyxl>=3.1.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+lightgbm>=4.0.0
+imbalanced-learn>=0.11.0
+
+# Statistical Analysis
+statsmodels>=0.14.0
+
+# Data Collection
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+urllib3>=2.0.0
+
+# Jupyter and Development
+jupyter>=1.0.0
+ipykernel>=6.25.0
+notebook>=7.0.0
+
+# Progress bars and utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+
+# Geographic data processing (optional - may have compatibility issues)
+# geopandas>=0.14.0
+# folium>=0.15.0
+
+# Model interpretation
+# shap>=0.43.0  # May have compatibility issues with Python 3.13
+# lime>=0.2.0   # May have compatibility issues
+
+# Data quality (using ydata-profiling instead of pandas-profiling)
+ydata-profiling>=4.0.0
+
+# Export and reporting
+fpdf2>=2.7.0
+reportlab>=4.0.0

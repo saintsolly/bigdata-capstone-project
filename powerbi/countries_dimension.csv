@@ -1,0 +1,55 @@
+country_code,country_name,region,country_id,region_code
+DZA,Algeria,North Africa,1,NA
+AGO,Angola,Central Africa,2,CA
+BEN,Benin,West Africa,3,WA
+BWA,Botswana,Southern Africa,4,SA
+BFA,Burkina Faso,West Africa,5,WA
+BDI,Burundi,East Africa,6,EA
+CMR,Cameroon,Central Africa,7,CA
+CPV,Cape Verde,West Africa,8,WA
+CAF,Central African Republic,Central Africa,9,CA
+TCD,Chad,Central Africa,10,CA
+COM,Comoros,East Africa,11,EA
+COG,Congo,Central Africa,12,CA
+COD,Democratic Republic of Congo,Central Africa,13,CA
+CIV,Ivory Coast,West Africa,14,WA
+DJI,Djibouti,East Africa,15,EA
+EGY,Egypt,North Africa,16,NA
+GNQ,Equatorial Guinea,Central Africa,17,CA
+ERI,Eritrea,East Africa,18,EA
+ETH,Ethiopia,East Africa,19,EA
+GAB,Gabon,Central Africa,20,CA
+GMB,Gambia,West Africa,21,WA
+GHA,Ghana,West Africa,22,WA
+GIN,Guinea,West Africa,23,WA
+GNB,Guinea-Bissau,West Africa,24,WA
+KEN,Kenya,East Africa,25,EA
+LSO,Lesotho,Southern Africa,26,SA
+LBR,Liberia,West Africa,27,WA
+LBY,Libya,North Africa,28,NA
+MDG,Madagascar,East Africa,29,EA
+MWI,Malawi,East Africa,30,EA
+MLI,Mali,West Africa,31,WA
+MRT,Mauritania,West Africa,32,WA
+MUS,Mauritius,East Africa,33,EA
+MAR,Morocco,North Africa,34,NA
+MOZ,Mozambique,East Africa,35,EA
+NAM,Namibia,Southern Africa,36,SA
+NER,Niger,West Africa,37,WA
+NGA,Nigeria,West Africa,38,WA
+RWA,Rwanda,East Africa,39,EA
+STP,Sao Tome and Principe,Central Africa,40,CA
+SEN,Senegal,West Africa,41,WA
+SYC,Seychelles,East Africa,42,EA
+SLE,Sierra Leone,West Africa,43,WA
+SOM,Somalia,East Africa,44,EA
+ZAF,South Africa,Southern Africa,45,SA
+SSD,South Sudan,East Africa,46,EA
+SDN,Sudan,North Africa,47,NA
+SWZ,Eswatini,Southern Africa,48,SA
+TZA,Tanzania,East Africa,49,EA
+TGO,Togo,West Africa,50,WA
+TUN,Tunisia,North Africa,51,NA
+UGA,Uganda,East Africa,52,EA
+ZMB,Zambia,East Africa,53,EA
+ZWE,Zimbabwe,East Africa,54,EA

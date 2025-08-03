@@ -1,0 +1,313 @@
+# African Governance Analysis - Git Ignore File
+# Author: EZEUGO UGONU SOLOMON (25862)
+
+# ===== PYTHON =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ===== JUPYTER NOTEBOOKS =====
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Jupyter Notebook outputs (optional - uncomment if you want to exclude outputs)
+# *.ipynb
+
+# ===== DATA SCIENCE =====
+# Large data files (keep smaller processed files)
+*.csv.gz
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+
+# Model files (large binary files)
+*.joblib
+*.model
+*.sav
+
+# ===== POWER BI =====
+# Power BI Desktop files (keep .pbix files but exclude temp files)
+*.pbix.tmp
+*.pbit.tmp
+~$*.pbix
+~$*.pbit
+
+# Power BI cache
+.powerbi/
+
+# ===== OPERATING SYSTEM =====
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===== IDEs AND EDITORS =====
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Temporary Items
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===== LOGS AND TEMPORARY FILES =====
+# Log files
+*.log
+logs/
+log/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ===== PROJECT SPECIFIC =====
+# Exclude large raw data files but keep sample/processed data
+# data/raw/*.csv
+# Uncomment above if raw data files are too large
+
+# Exclude very large output files
+reports/large_outputs/
+outputs/temp/
+
+# Exclude API keys and secrets
+secrets.py
+config.ini
+.env.local
+.env.production
+
+# Exclude backup files
+*.bak
+*.backup
+backup/
+
+# Exclude test outputs
+test_outputs/
+temp_analysis/
+
+# ===== KEEP THESE IMPORTANT FILES =====
+# Explicitly keep important project files
+!README.md
+!requirements.txt
+!*.py
+!notebooks/*.ipynb
+!data/processed/*.csv
+!powerbi/*.csv
+!powerbi/*.md
+!reports/*.md
+!reports/*.pptx
+!reports/screenshots/*.png
+!reports/*.html
+
+# ===== FINAL NOTES =====
+# This .gitignore is configured for the African Governance Analysis project
+# It excludes temporary files, large data files, and system files
+# while preserving all essential project deliverables
+# 
+# Key files to include in repository:
+# - All Python scripts and notebooks
+# - Processed data files (CSV)
+# - Documentation (MD files)
+# - PowerPoint presentation
+# - Screenshots and visualizations
+# - Power BI data preparation files
+# - Project configuration files

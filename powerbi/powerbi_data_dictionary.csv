@@ -1,0 +1,23 @@
+Column,Description,Source
+country_code,ISO 3-letter country code,ISO
+country_name,Country name,Various
+year,Year of observation (2000-2023),Time dimension
+region,African region classification,Custom classification
+democracy_composite,"Composite democracy score (0-1, higher = more democratic)",V-Dem composite
+governance_composite,"Composite governance score (-2.5 to 2.5, higher = better governance)",World Bank composite
+hdi_value,"Human Development Index (0-1, higher = better development)",UNDP
+democracy_category,"Democracy level category (Autocracy, Low, Moderate, High Democracy)",Derived from democracy_composite
+development_category,"Development level category (Low, Medium, High, Very High Development)",Derived from hdi_value
+v2x_polyarchy,Electoral democracy index (V-Dem),V-Dem
+v2x_libdem,Liberal democracy index (V-Dem),V-Dem
+v2x_civlib,Civil liberties index (V-Dem),V-Dem
+v2x_rule,Rule of law index (V-Dem),V-Dem
+Voice_and_Accountability,Voice and accountability (World Bank),World Bank WGI
+Political_Stability,Political stability and absence of violence (World Bank),World Bank WGI
+Government_Effectiveness,Government effectiveness (World Bank),World Bank WGI
+Regulatory_Quality,Regulatory quality (World Bank),World Bank WGI
+Rule_of_Law,Rule of law (World Bank),World Bank WGI
+Control_of_Corruption,Control of corruption (World Bank),World Bank WGI
+life_expectancy,Life expectancy at birth (years),UNDP HDR
+education_index,Education index (0-1),UNDP HDR
+gni_per_capita,Gross national income per capita (USD),World Bank
